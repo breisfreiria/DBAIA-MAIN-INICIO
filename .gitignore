@@ -1,0 +1,7 @@
+# Credenciais e ambiente
+.env
+.env.*
+!.env.example
+
+# Claude Code local
+.claude/settings.local.json
